@@ -89,7 +89,6 @@ Related Resources:
 ### AIGC IQA
 
 - `[Arxiv 2026]` [One Worse Image Flips the Winner: Candidate-Set Sensitivity of Multimodal Judges and Swap-Pair Rewards for Image Generation](https://arxiv.org/abs/2611.38264), Chang et al. | Candidate-set sensitivity in multimodal judges and pairwise comparisons in both orders for best-of-N selection and GRPO rewards | [Bibtex](./iqa_ref.bib#L1508-L1517)
-- `[Website 2026]` [ImageBench V1: Text-to-Image Benchmark with VLM Judges](https://imagebench.ai/imagebench-v1), imagebench.ai. [Project](https://imagebench.ai) | [Methodology](https://imagebench.ai/methodology-v1)
 - `[Arxiv 2026]` [ELIQ: A Label-Free Framework for Quality Assessment of Evolving AI-Generated Images](https://arxiv.org/abs/2602.03558), Li et al. [Bibtex](./iqa_ref.bib#L1236-L1241)
 - `[Arxiv 2026]` [EduVQA: Benchmarking AI-Generated Video Quality Assessment for Education](https://arxiv.org/abs/2603.03066), Chen et al. [Bibtex](./iqa_ref.bib#L1243-L1248)
 - ✨`[CVPR 2024 (Best Paper)]` [Rich Human Feedback for Text-to-Image Generation](https://arxiv.org/abs/2312.10240), Liang et al. [Github](https://github.com/google-research-datasets/richhf-18k) | [Bibtex](./iqa_ref.bib#L1098-L1103)
