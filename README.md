@@ -175,6 +175,7 @@ Related Resources:
 
 ### Full Reference (FR)
 
+- `[NeurIPS 2026]` [The Many Senses of Visual Similarity: A Text-Prompted Image Perceptual Metric](https://arxiv.org/abs/2607.18237), Wang et al. | TPIPS measures image-pair similarity for a visual aspect specified in text | [Github](https://github.com/adobe-research/TPIPS) | [Project](https://peterwang512.github.io/TPIPS/) | [Bibtex](./iqa_ref.bib#L1519-L1526)
 - `[Arxiv 2026]` [JLD: Perceptual Distance Through A Jacobian Lens](https://arxiv.org/abs/2610.05967), Saini et al., FR. Frozen vision encoder with a Jacobian lens. [Github](https://github.com/shreshthsaini/jld) | [Project](https://shreshthsaini.github.io/jld/) | [Bibtex](./iqa_ref.bib#L1413-L1421)
 - `[ECCV2022]` [Shift-tolerant Perceptual Similarity Metric](https://arxiv.org/abs/2211.052152207.13686), Ghildyal et al. [Github](https://github.com/abhijay9/ShiftTolerant-LPIPS) | [Bibtex](./iqa_ref.bib#L732-L737)
 - `[BMVC2022]` [Content-Diverse Comparisons improve IQA](https://arxiv.org/abs/2211.05215), Thong et al. [Bibtex](./iqa_ref.bib#L725-L730)
